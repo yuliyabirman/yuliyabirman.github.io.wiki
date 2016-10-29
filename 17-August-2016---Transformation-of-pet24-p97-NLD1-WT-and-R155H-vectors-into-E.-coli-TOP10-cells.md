@@ -23,7 +23,7 @@ into each tube added 3ml LB + 3ul 1000X kanamycin (from May) + 1 colony
 Shook at 37*C overnight (from 4:30 pm to 9:30pm)
 NOTE: NEXT TIME USE A HIGHER VOLUME OR SHAKE FOR LONGER!!
 
-19 August 2016 - Mini-prepped cultures and sent for sequencing
+# 19 August 2016 - Mini-prepped cultures and sent for sequencing
 Mini-preps: Used 40 ul EB Buffer to elute
 Also made glycerol stocks (750 ul of Greg’s 50% glycerol stock, 750 ul of culture)
 
