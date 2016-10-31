@@ -38,7 +38,12 @@ Submitted 30 ul of May’s 2uM stocks of T7 forward and reverse primers
 
 # 20 August 2016
 Sequencing results came back good! Decided to go forward with WT #1 and R155H
-
+[[attachments/160820 - align R155H ND1L - T7 fwd primer - GOOD, with R (CGT) --> H(CAT) mutation.pdf]]
+[[attachments/160820 - align R155H ND1L - T7 terminal primer - GOOD.pdf]]
+[[attachments/160820 - align WT 1 ND1L - T7 fwd primer - GOOD.pdf]]
+[[attachments/160820 - align WT 1 ND1L - T7 terminal primer - GOOD.pdf]]
+[[attachments/160820 - align WT 2 ND1L - T7 fwd primer - GOOD.pdf]]
+[[attachments/160820 - align WT 2 ND1L - T7 terminal primer - GOOD.pdf]]
 
 
 
